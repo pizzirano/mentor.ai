@@ -1,0 +1,58 @@
+services:
+
+  ollama:
+
+    image: ollama/ollama:latest
+
+    container_name: mentor_ollama
+
+    env_file:
+      - .env
+
+    environment:
+      - OLLAMA_CONTEXT_LENGTH=${OLLAMA_CONTEXT_LENGTH}
+      - OLLAMA_KEEP_ALIVE=${OLLAMA_KEEP_ALIVE}
+
+    volumes:
+      - ollama_data:/root/.ollama
+
+    ports:
+      - "11434:11434"
+
+    restart: unless-stopped
+
+    # CPU-only
+    # Ollama detecta automaticamente
+
+
+  bot:
+
+    build: ./bot
+
+    container_name: mentor_bot
+
+    env_file:
+      - .env
+
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+
+    volumes:
+
+      # Piper TTS
+      - ./bot/models/piper:/models/piper
+
+      # áudio temporário
+      - audio_tmp:/tmp/audio
+
+    depends_on:
+      - ollama
+
+    restart: unless-stopped
+
+
+volumes:
+
+  ollama_data:
+
+  audio_tmp:

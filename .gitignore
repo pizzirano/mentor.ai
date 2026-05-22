@@ -1,0 +1,130 @@
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+*.whl
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+
+# Translations
+*.mo
+
+# Django stuff:
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask/Django/Python env files
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+.virtualenv/
+
+# Pyre / mypy / pytype caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# pyproject build
+.tox/
+dist/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+# Docker
+# Ignore local Docker overrides and compose fragments
+docker-compose.override.yml
+.env.docker
+
+# Local runtime files
+tmp_audio/
+logs/
+
+# Model artifacts (onnx, large binaries)
+/bot/models/
+/bot/models/**
+
+# Audio / generated files
+/bot/tmp_audio/
+/tmp_audio/
+
+# Generated pipenv / poetry files
+.pip-wheel-metadata/
+.poetry/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Editor backup files
+*~
+
+# JetBrains
+.idea/
+
+# VS Code workspace settings
+.vscode/
+
+# Secret keys
+*.pem
+*.key
+
+# Build artifacts
+*.o
+*.a
+*.lib
+
+# System files
+Thumbs.db
+
+# Tests
+.coverage
+
